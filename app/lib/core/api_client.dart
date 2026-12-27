@@ -15,7 +15,7 @@ class ApiClient {
   final Dio dio;
 
   Future<bool> checkHealth() async {
-    final response = await dio.get>('/health');
+    final response = await dio.get('/health');
     return response.statusCode == 200 && response.data?['status'] == 'ok';
   }
 }

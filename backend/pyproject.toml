@@ -13,6 +13,7 @@ dependencies = [
     "email-validator",
 ]
 
+
 [build-system]
 requires = ["setuptools"]
 build-backend = "setuptools.build_meta"
