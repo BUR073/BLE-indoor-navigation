@@ -1,11 +1,8 @@
 FROM ghcr.io/cirruslabs/flutter:stable AS builder
 
 WORKDIR /app
-COPY pubspec.* ./
-RUN flutter pub get
-
 COPY . .
-RUN flutter build web --release
+RUN flutter pub get && flutter build web --release
 
 FROM nginx:alpine
 RUN rm -rf /usr/share/nginx/html/*
