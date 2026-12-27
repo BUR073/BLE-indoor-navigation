@@ -68,5 +68,4 @@ class _NavDashboardAppState extends State<NavDashboardApp> {
       ),
     );
   }
-
 }
