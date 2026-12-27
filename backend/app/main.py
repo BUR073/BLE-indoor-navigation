@@ -1,23 +1,13 @@
-from fastapi import FastAPI, WebSocket, WebSocketDisconnect
+from fastapi import Depends, FastAPI
+from sqlalchemy import text
+from sqlalchemy.orm import Session
 
-app = FastAPI(title="BLE Nav Backend")
+from app.db.session import get_db
+
+app = FastAPI(title="My App API")
+
 
 @app.get("/health")
-def health():
+def health(db: Session = Depends(get_db)):
+    db.execute(text("SELECT 1"))
     return {"status": "ok"}
-
-@app.websocket("/ws/nav/{session_id}")
-async def nav_ws(websocket: WebSocket, session_id: str):
-    await websocket.accept()
-    try:
-        while True:
-            payload = await websocket.receive_json()
-            readings = payload.get("readings", [])
-            await websocket.send_json({
-                "session_id": session_id,
-                "timestamp_ms": payload.get("timestamp_ms"),
-                "received_count": len(readings),
-                "position": None,
-            })
-    except WebSocketDisconnect:
-        pass
