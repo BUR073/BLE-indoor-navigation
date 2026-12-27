@@ -1,2 +1,11 @@
-Firmware/build/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+app/.dart_tool/
+app/build/
+app/.flutter-plugins*
+
+Firmware/build*/
 Firmware/sdkconfig
