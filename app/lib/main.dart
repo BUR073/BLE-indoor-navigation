@@ -1,5 +1,5 @@
 import 'dart:convert';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:web_socket_channel/web_socket_channel.dart';
 
 void main() => runApp(const NavDashboardApp());
@@ -68,4 +68,5 @@ class _NavDashboardAppState extends State<NavDashboardApp> {
       ),
     );
   }
+
 }
