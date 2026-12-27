@@ -19,17 +19,29 @@ class _AuthGateScreenState extends State<AuthGateScreen> {
 
   @override
   Widget build(BuildContext context) {
+    final isDark = Theme.of(context).brightness == Brightness.dark;
+
     return AnimatedBuilder(
       animation: widget.controller,
       builder: (context, _) {
         final c = widget.controller;
         return Scaffold(
           body: Container(
-            decoration: const BoxDecoration(
+            decoration: BoxDecoration(
               gradient: LinearGradient(
                 begin: Alignment.topLeft,
                 end: Alignment.bottomRight,
-                colors: [Color(0xFFEFF3FA), Color(0xFFF7F7FA), Color(0xFFECEEF5)],
+                colors: isDark
+                    ? const [
+                  Color(0xFF0E1014),
+                  Color(0xFF15181E),
+                  Color(0xFF0B0D10),
+                ]
+                    : const [
+                  Color(0xFFEFF3FA),
+                  Color(0xFFF7F7FA),
+                  Color(0xFFECEEF5),
+                ],
               ),
             ),
             child: Center(
@@ -79,9 +91,10 @@ class _AuthCardState extends State<_AuthCard> {
   @override
   Widget build(BuildContext context) {
     final busy = widget.controller.status == AuthStatus.loading;
+    final isDark = Theme.of(context).brightness == Brightness.dark;
 
     return _MacWindowCard(
-      title: _isRegister ? 'Create Apple-Style Account' : 'Sign In',
+      title: _isRegister ? 'Register an Account' : 'Sign In',
       child: Column(
         mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -118,12 +131,24 @@ class _AuthCardState extends State<_AuthCard> {
             Container(
               padding: const EdgeInsets.all(10),
               decoration: BoxDecoration(
-                color: const Color(0x18FF3B30),
+                color: isDark
+                    ? const Color(0x33FF453A)
+                    : const Color(0x18FF3B30),
                 borderRadius: BorderRadius.circular(8),
+                border: Border.all(
+                  color: isDark
+                      ? const Color(0x66FF453A)
+                      : const Color(0x33FF3B30),
+                ),
               ),
               child: Text(
                 widget.controller.error!,
-                style: const TextStyle(color: Color(0xFFD70015), fontSize: 13),
+                style: TextStyle(
+                  color: isDark
+                      ? const Color(0xFFFF6961)
+                      : const Color(0xFFD70015),
+                  fontSize: 13,
+                ),
               ),
             ),
           ],
@@ -132,13 +157,18 @@ class _AuthCardState extends State<_AuthCard> {
             onPressed: busy ? null : _onSubmit,
             style: FilledButton.styleFrom(
               padding: const EdgeInsets.symmetric(vertical: 12),
-              shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(8)),
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(8),
+              ),
             ),
             child: busy
                 ? const SizedBox(
               width: 18,
               height: 18,
-              child: CircularProgressIndicator(strokeWidth: 2, color: Colors.white),
+              child: CircularProgressIndicator(
+                strokeWidth: 2,
+                color: Colors.white,
+              ),
             )
                 : Text(_isRegister ? 'Create Account' : 'Continue'),
           ),
@@ -157,6 +187,9 @@ class _ProfileSheet extends StatelessWidget {
   Widget build(BuildContext context) {
     final user = controller.user ?? const {};
     final busy = controller.status == AuthStatus.loading;
+    final theme = Theme.of(context);
+    final isDark = theme.brightness == Brightness.dark;
+    final accent = theme.colorScheme.primary;
 
     return _MacWindowCard(
       title: 'Account',
@@ -166,10 +199,10 @@ class _ProfileSheet extends StatelessWidget {
         children: [
           Row(
             children: [
-              const CircleAvatar(
+              CircleAvatar(
                 radius: 24,
-                backgroundColor: Color(0x180A84FF),
-                child: Icon(Icons.person_outline, color: Color(0xFF0A84FF)),
+                backgroundColor: accent.withValues(alpha: isDark ? 0.22 : 0.12),
+                child: Icon(Icons.person_outline, color: accent),
               ),
               const SizedBox(width: 12),
               Expanded(
@@ -178,11 +211,19 @@ class _ProfileSheet extends StatelessWidget {
                   children: [
                     Text(
                       (user['email'] ?? 'Signed in').toString(),
-                      style: const TextStyle(fontWeight: FontWeight.w600, fontSize: 15),
+                      style: const TextStyle(
+                        fontWeight: FontWeight.w600,
+                        fontSize: 15,
+                      ),
                     ),
                     Text(
                       'ID: ${(user['id'] ?? '').toString()}',
-                      style: const TextStyle(color: Colors.black54, fontSize: 12),
+                      style: TextStyle(
+                        color: theme.colorScheme.onSurface.withValues(
+                          alpha: 0.65,
+                        ),
+                        fontSize: 12,
+                      ),
                     ),
                   ],
                 ),
@@ -214,17 +255,26 @@ class _MacWindowCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final isDark = theme.brightness == Brightness.dark;
+    final cardColor = isDark
+        ? const Color(0xFF1C1F26).withValues(alpha: 0.96)
+        : Colors.white.withValues(alpha: 0.94);
+    final hairline = isDark
+        ? const Color(0x24FFFFFF)
+        : const Color(0x18000000);
+
     return Container(
       margin: const EdgeInsets.all(20),
       decoration: BoxDecoration(
-        color: Colors.white.withValues(alpha: 0.92),
+        color: cardColor,
         borderRadius: BorderRadius.circular(14),
-        border: Border.all(color: const Color(0x22000000)),
-        boxShadow: const [
+        border: Border.all(color: hairline),
+        boxShadow: [
           BoxShadow(
-            color: Color(0x14000000),
-            blurRadius: 28,
-            offset: Offset(0, 12),
+            color: Colors.black.withValues(alpha: isDark ? 0.55 : 0.14),
+            blurRadius: 32,
+            offset: const Offset(0, 14),
           ),
         ],
       ),
@@ -232,45 +282,20 @@ class _MacWindowCard extends StatelessWidget {
         mainAxisSize: MainAxisSize.min,
         children: [
           Container(
+            width: double.infinity,
             padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 11),
-            decoration: const BoxDecoration(
-              border: Border(bottom: BorderSide(color: Color(0x14000000))),
+            decoration: BoxDecoration(
+              border: Border(bottom: BorderSide(color: hairline)),
             ),
-            child: Row(
-              children: [
-                const _TrafficDot(color: Color(0xFFFF5F56)),
-                const SizedBox(width: 7),
-                const _TrafficDot(color: Color(0xFFFFBD2E)),
-                const SizedBox(width: 7),
-                const _TrafficDot(color: Color(0xFF27C93F)),
-                const Spacer(),
-                Text(
-                  title,
-                  style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w600),
-                ),
-                const Spacer(),
-                const SizedBox(width: 48),
-              ],
+            child: Text(
+              title,
+              textAlign: TextAlign.center,
+              style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w600),
             ),
           ),
           Padding(padding: const EdgeInsets.all(20), child: child),
         ],
       ),
-    );
-  }
-}
-
-class _TrafficDot extends StatelessWidget {
-  const _TrafficDot({required this.color});
-
-  final Color color;
-
-  @override
-  Widget build(BuildContext context) {
-    return Container(
-      width: 11,
-      height: 11,
-      decoration: BoxDecoration(color: color, shape: BoxShape.circle),
     );
   }
 }

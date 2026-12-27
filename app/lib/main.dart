@@ -30,6 +30,8 @@ class _AuthAppState extends State<AuthApp> {
       title: 'Auth',
       debugShowCheckedModeBanner: false,
       theme: buildMacOsTheme(),
+      darkTheme: buildMacOsDarkTheme(),
+      themeMode: ThemeMode.dark,
       home: AuthGateScreen(controller: _controller),
     );
   }
