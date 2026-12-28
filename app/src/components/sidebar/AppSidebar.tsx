@@ -29,7 +29,7 @@ export function AppSidebar({ title = 'BLE Nav' }: AppSidebarProps) {
                 accessibilityLabel="Open menu"
                 onPress={() => setOpen(true)}
             >
-                <View className="h-[18px] w-6 justify-between py-[1px]">
+                <View className="h-4.5 w-6 justify-between py-px">
                     <View className="h-[2.2px] w-full rounded-full bg-slate-900 dark:bg-slate-50" />
                     <View className="h-[2.2px] w-full rounded-full bg-slate-900 dark:bg-slate-50" />
                     <View className="h-[2.2px] w-full rounded-full bg-slate-900 dark:bg-slate-50" />

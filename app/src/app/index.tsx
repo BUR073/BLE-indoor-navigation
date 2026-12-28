@@ -1,7 +1,7 @@
 import { Text, View } from 'react-native';
 import { Surface } from 'heroui-native';
 import { useAuth } from '@/providers/authContext';
-import { AppSidebar } from '@/components/AppSidebar';
+import { AppSidebar } from '@/components/sidebar/AppSidebar';
 
 export default function HomeScreen() {
     const { user } = useAuth();
