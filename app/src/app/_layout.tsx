@@ -1,7 +1,10 @@
 import { useEffect } from 'react';
 import { ActivityIndicator, View } from 'react-native';
+import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { Stack, useRouter, useSegments } from 'expo-router';
+import { HeroUINativeProvider } from 'heroui-native';
 import { AuthProvider, useAuth } from '@/providers/authContext';
+import '@/global.css';
 
 function RootNavigator() {
     const { isAuthenticated, isLoading } = useAuth();
@@ -32,8 +35,12 @@ function RootNavigator() {
 
 export default function RootLayout() {
     return (
-        <AuthProvider>
-            <RootNavigator />
-        </AuthProvider>
+        <GestureHandlerRootView style={{ flex: 1 }}>
+            <HeroUINativeProvider>
+                <AuthProvider>
+                    <RootNavigator />
+                </AuthProvider>
+            </HeroUINativeProvider>
+        </GestureHandlerRootView>
     );
 }

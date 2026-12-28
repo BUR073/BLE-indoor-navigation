@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react';
-import { Animated, Modal, Pressable, StyleSheet, Text, View } from 'react-native';
+import { Animated, Modal, Pressable, Text, View } from 'react-native';
+import { Button, LinkButton, Separator } from 'heroui-native';
 
 export interface SidebarItem {
     label: string;
@@ -24,23 +25,24 @@ export function Sidebar({
                             items,
                             footerItem,
                         }: SidebarProps) {
-    const translateX = useRef(new Animated.Value(-DRAWER_WIDTH)).current;
+    const translateXRef = useRef(new Animated.Value(-DRAWER_WIDTH));
 
     useEffect(() => {
+        const anim = translateXRef.current;
         if (!visible) {
-            translateX.setValue(-DRAWER_WIDTH);
+            anim.setValue(-DRAWER_WIDTH);
             return;
         }
 
-        Animated.timing(translateX, {
+        Animated.timing(anim, {
             toValue: 0,
             duration: 220,
             useNativeDriver: true,
         }).start();
-    }, [visible, translateX]);
+    }, [visible]);
 
     const handleClose = () => {
-        Animated.timing(translateX, {
+        Animated.timing(translateXRef.current, {
             toValue: -DRAWER_WIDTH,
             duration: 180,
             useNativeDriver: true,
@@ -52,18 +54,25 @@ export function Sidebar({
     const renderItem = (item: SidebarItem) => {
         const isDanger = item.variant === 'danger';
         return (
-            <Pressable
+            <Button
                 key={item.label}
-                style={[styles.item, isDanger && styles.dangerItem]}
+                variant={isDanger ? 'danger-soft' : 'ghost'}
+                className="justify-start rounded-lg px-3 py-3"
                 onPress={() => {
                     handleClose();
                     item.onPress();
                 }}
             >
-                <Text style={[styles.itemText, isDanger && styles.dangerText]}>
+                <Button.Label
+                    className={
+                        isDanger
+                            ? 'text-base font-semibold text-red-300'
+                            : 'text-base font-medium text-slate-50'
+                    }
+                >
                     {item.label}
-                </Text>
-            </Pressable>
+                </Button.Label>
+            </Button>
         );
     };
 
@@ -74,84 +83,35 @@ export function Sidebar({
             animationType="fade"
             onRequestClose={handleClose}
         >
-            <View style={styles.overlay}>
-                <Animated.View style={[styles.panel, { transform: [{ translateX }] }]}>
-                    <View style={styles.header}>
-                        <Text style={styles.title}>{title}</Text>
-                        <Pressable onPress={handleClose} hitSlop={10}>
-                            <Text style={styles.closeText}>Done</Text>
-                        </Pressable>
+            <View className="flex-1 flex-row">
+                <Animated.View
+                    className="w-[270px] gap-5 bg-slate-900 px-[18px] pb-8 pt-[58px]"
+                    style={{ transform: [{ translateX: translateXRef.current }] }}
+                >
+                    <View className="flex-row items-center justify-between">
+                        <Text className="text-xl font-bold text-white">{title}</Text>
+                        <LinkButton onPress={handleClose}>
+                            <LinkButton.Label className="text-base font-semibold text-sky-400">
+                                Done
+                            </LinkButton.Label>
+                        </LinkButton>
                     </View>
 
-                    <View style={styles.list}>{items.map(renderItem)}</View>
+                    <View className="gap-1.5">{items.map(renderItem)}</View>
 
                     {footerItem ? (
-                        <View style={styles.footer}>{renderItem(footerItem)}</View>
+                        <View className="mt-auto gap-3 pt-3">
+                            <Separator className="bg-slate-400/20" />
+                            {renderItem(footerItem)}
+                        </View>
                     ) : null}
                 </Animated.View>
 
-                <Pressable style={styles.backdrop} onPress={handleClose} />
+                <Pressable
+                    className="flex-1 bg-slate-900/45"
+                    onPress={handleClose}
+                />
             </View>
         </Modal>
     );
 }
-
-const styles = StyleSheet.create({
-    overlay: {
-        flex: 1,
-        flexDirection: 'row',
-    },
-    panel: {
-        width: DRAWER_WIDTH,
-        backgroundColor: '#0f172a',
-        paddingTop: 58,
-        paddingHorizontal: 18,
-        paddingBottom: 32,
-        gap: 20,
-    },
-    backdrop: {
-        flex: 1,
-        backgroundColor: 'rgba(15, 23, 42, 0.45)',
-    },
-    header: {
-        flexDirection: 'row',
-        justifyContent: 'space-between',
-        alignItems: 'center',
-    },
-    title: {
-        color: '#fff',
-        fontSize: 20,
-        fontWeight: '700',
-    },
-    closeText: {
-        color: '#38bdf8',
-        fontSize: 16,
-        fontWeight: '600',
-    },
-    list: {
-        gap: 6,
-    },
-    footer: {
-        marginTop: 'auto',
-        paddingTop: 12,
-        borderTopWidth: 1,
-        borderTopColor: 'rgba(148, 163, 184, 0.2)',
-    },
-    item: {
-        paddingVertical: 12,
-        paddingHorizontal: 12,
-        borderRadius: 8,
-    },
-    dangerItem: {
-        backgroundColor: 'rgba(185, 28, 28, 0.2)',
-    },
-    itemText: {
-        color: '#f8fafc',
-        fontSize: 16,
-        fontWeight: '500',
-    },
-    dangerText: {
-        color: '#fca5a5',
-        fontWeight: '600',
-    },
-});

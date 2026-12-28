@@ -1,6 +1,7 @@
 import { useState } from 'react';
-import { Pressable, StyleSheet, View } from 'react-native';
+import { View } from 'react-native';
 import { useRouter } from 'expo-router';
+import { Button } from 'heroui-native';
 import { useAuth } from '@/providers/authContext';
 import { Sidebar, type SidebarItem } from './Sidebar';
 
@@ -20,18 +21,20 @@ export function AppSidebar({ title = 'BLE Nav' }: AppSidebarProps) {
 
     return (
         <>
-            <Pressable
-                onPress={() => setOpen(true)}
+            <Button
+                variant="ghost"
+                isIconOnly
                 hitSlop={10}
                 accessibilityRole="button"
                 accessibilityLabel="Open menu"
+                onPress={() => setOpen(true)}
             >
-                <View style={styles.burger}>
-                    <View style={styles.burgerLine} />
-                    <View style={styles.burgerLine} />
-                    <View style={styles.burgerLine} />
+                <View className="h-[18px] w-6 justify-between py-[1px]">
+                    <View className="h-[2.2px] w-full rounded-full bg-slate-900 dark:bg-slate-50" />
+                    <View className="h-[2.2px] w-full rounded-full bg-slate-900 dark:bg-slate-50" />
+                    <View className="h-[2.2px] w-full rounded-full bg-slate-900 dark:bg-slate-50" />
                 </View>
-            </Pressable>
+            </Button>
 
             <Sidebar
                 visible={open}
@@ -47,18 +50,3 @@ export function AppSidebar({ title = 'BLE Nav' }: AppSidebarProps) {
         </>
     );
 }
-
-const styles = StyleSheet.create({
-    burger: {
-        width: 24,
-        height: 18,
-        justifyContent: 'space-between',
-        paddingVertical: 1,
-    },
-    burgerLine: {
-        height: 2.2,
-        width: '100%',
-        borderRadius: 2,
-        backgroundColor: '#0f172a',
-    },
-});

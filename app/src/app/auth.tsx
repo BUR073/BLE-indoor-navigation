@@ -1,14 +1,16 @@
 import { useState } from 'react';
+import { KeyboardAvoidingView, Platform, Text, View } from 'react-native';
 import {
-    ActivityIndicator,
-    KeyboardAvoidingView,
-    Platform,
-    Pressable,
-    StyleSheet,
-    Text,
-    TextInput,
-    View,
-} from 'react-native';
+    Button,
+    FieldError,
+    Input,
+    Label,
+    LinkButton,
+    Spinner,
+    Surface,
+    TextField,
+    useThemeColor,
+} from 'heroui-native';
 import { AuthModeEnum } from '@/enums/authModeEnum';
 import { useAuth } from '@/providers/authContext';
 
@@ -20,6 +22,9 @@ export default function AuthScreen() {
     const [submitting, setSubmitting] = useState(false);
     const [error, setError] = useState<string | null>(null);
 
+    const accentForeground = useThemeColor('accent-foreground');
+    const isLogin = mode === AuthModeEnum.LOGIN;
+
     const handleSubmit = async () => {
         setError(null);
         if (!email.trim() || password.length < 6) {
@@ -29,7 +34,7 @@ export default function AuthScreen() {
 
         setSubmitting(true);
         try {
-            if (mode === AuthModeEnum.LOGIN) {
+            if (isLogin) {
                 await login(email, password);
             } else {
                 await register(email, password);
@@ -43,84 +48,72 @@ export default function AuthScreen() {
 
     return (
         <KeyboardAvoidingView
-            style={styles.container}
+            className="flex-1 justify-center bg-background p-5"
             behavior={Platform.OS === 'ios' ? 'padding' : undefined}
         >
-            <View style={styles.card}>
-                <Text style={styles.title}>BLE Indoor Nav</Text>
-                <Text style={styles.subtitle}>
-                    {mode === 'login' ? 'Sign in to sync floorplans & logs' : 'Create an account'}
-                </Text>
+            <Surface className="gap-4 rounded-2xl p-5">
+                <View className="gap-1">
+                    <Text className="text-2xl font-bold text-foreground">BLE Indoor Nav</Text>
+                    <Text className="text-sm text-muted">
+                        {isLogin ? 'Sign in to sync floorplans & logs' : 'Create an account'}
+                    </Text>
+                </View>
 
-                <TextInput
-                    style={styles.input}
-                    placeholder="Email"
-                    autoCapitalize="none"
-                    autoCorrect={false}
-                    keyboardType="email-address"
-                    value={email}
-                    onChangeText={setEmail}
-                />
+                <TextField isRequired isInvalid={Boolean(error && !email.trim())}>
+                    <Label>Email</Label>
+                    <Input
+                        placeholder="Email"
+                        autoCapitalize="none"
+                        autoCorrect={false}
+                        keyboardType="email-address"
+                        value={email}
+                        onChangeText={setEmail}
+                    />
+                </TextField>
 
-                <TextInput
-                    style={styles.input}
-                    placeholder="Password"
-                    secureTextEntry
-                    value={password}
-                    onChangeText={setPassword}
-                />
+                <TextField isRequired isInvalid={Boolean(error && password.length < 6)}>
+                    <Label>Password</Label>
+                    <Input
+                        placeholder="Password"
+                        secureTextEntry
+                        value={password}
+                        onChangeText={setPassword}
+                    />
+                    {error ? <FieldError>{error}</FieldError> : null}
+                </TextField>
 
-                {error ? <Text style={styles.error}>{error}</Text> : null}
-
-                <Pressable style={styles.button} onPress={handleSubmit} disabled={submitting}>
+                <Button
+                    className="mt-1"
+                    onPress={handleSubmit}
+                    isDisabled={submitting}
+                >
                     {submitting ? (
-                        <ActivityIndicator color="#fff" />
+                        <Spinner color={accentForeground} />
                     ) : (
-                        <Text style={styles.buttonText}>
-                            {mode === 'login' ? 'Log In' : 'Create Account'}
-                        </Text>
+                        <Button.Label>
+                            {isLogin ? 'Log In' : 'Create Account'}
+                        </Button.Label>
                     )}
-                </Pressable>
+                </Button>
 
-                <Pressable
-                    style={styles.switchBtn}
+                <LinkButton
+                    className="mt-1 self-center"
                     onPress={() => {
                         setError(null);
-                        setMode((prev) => (prev === 'login' ? 'register' : 'login'));
+                        setMode((prev) =>
+                            prev === AuthModeEnum.LOGIN
+                                ? AuthModeEnum.REGISTER
+                                : AuthModeEnum.LOGIN,
+                        );
                     }}
                 >
-                    <Text style={styles.switchText}>
-                        {mode === 'login' ? 'Need an account? Register' : 'Already have an account? Log in'}
-                    </Text>
-                </Pressable>
-            </View>
+                    <LinkButton.Label>
+                        {isLogin
+                            ? 'Need an account? Register'
+                            : 'Already have an account? Log in'}
+                    </LinkButton.Label>
+                </LinkButton>
+            </Surface>
         </KeyboardAvoidingView>
     );
 }
-
-const styles = StyleSheet.create({
-    container: { flex: 1, justifyContent: 'center', padding: 20, backgroundColor: '#f4f6f8' },
-    card: { backgroundColor: '#fff', borderRadius: 12, padding: 20, gap: 12 },
-    title: { fontSize: 24, fontWeight: '700' },
-    subtitle: { fontSize: 14, color: '#555', marginBottom: 4 },
-    input: {
-        borderWidth: 1,
-        borderColor: '#d0d7de',
-        borderRadius: 8,
-        paddingHorizontal: 12,
-        paddingVertical: 10,
-        fontSize: 16,
-        backgroundColor: '#fff',
-    },
-    button: {
-        backgroundColor: '#0f172a',
-        borderRadius: 8,
-        paddingVertical: 12,
-        alignItems: 'center',
-        marginTop: 4,
-    },
-    buttonText: { color: '#fff', fontSize: 16, fontWeight: '600' },
-    error: { color: '#b91c1c', fontSize: 13 },
-    switchBtn: { alignItems: 'center', marginTop: 6 },
-    switchText: { color: '#0f172a', fontWeight: '500' },
-});

@@ -1,38 +1,27 @@
-import { StyleSheet, Text, View } from 'react-native';
+import { Text, View } from 'react-native';
+import { Surface } from 'heroui-native';
 import { useAuth } from '@/providers/authContext';
-import {AppSidebar} from "@/components/AppSidebar";
-
+import { AppSidebar } from '@/components/AppSidebar';
 
 export default function HomeScreen() {
     const { user } = useAuth();
 
     return (
-        <View style={styles.container}>
-            <View style={styles.topBar}>
+        <View className="flex-1 bg-background">
+            <View className="flex-row items-center gap-3.5 border-b border-divider px-4 pb-3 pt-14">
                 <AppSidebar />
-                <Text style={styles.topTitle}>Indoor Navigation</Text>
+                <Text className="text-lg font-bold text-foreground">
+                    Indoor Navigation
+                </Text>
             </View>
 
-            <View style={styles.content}>
-                <Text style={styles.subtitle}>Signed in as {user?.email ?? 'Unknown user'}</Text>
+            <View className="flex-1 items-center justify-center p-5">
+                <Surface className="w-full max-w-md rounded-2xl p-5">
+                    <Text className="text-sm text-muted">
+                        Signed in as {user?.email ?? 'Unknown user'}
+                    </Text>
+                </Surface>
             </View>
         </View>
     );
 }
-
-const styles = StyleSheet.create({
-    container: { flex: 1, backgroundColor: '#fff' },
-    topBar: {
-        flexDirection: 'row',
-        alignItems: 'center',
-        gap: 14,
-        paddingTop: 56,
-        paddingHorizontal: 16,
-        paddingBottom: 12,
-        borderBottomWidth: 1,
-        borderBottomColor: '#e2e8f0',
-    },
-    topTitle: { fontSize: 18, fontWeight: '700', color: '#0f172a' },
-    content: { flex: 1, justifyContent: 'center', alignItems: 'center', padding: 20 },
-    subtitle: { fontSize: 15, color: '#475569' },
-});
