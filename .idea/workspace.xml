@@ -5,144 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="83944536-b6ce-448e-91b4-afb31f2533e0" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/.metadata" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/README.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/analysis_options.yaml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/android/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/android/app/build.gradle.kts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/android/app/src/debug/AndroidManifest.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/android/app/src/main/AndroidManifest.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/android/app/src/main/kotlin/com/example/app/MainActivity.kt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/android/app/src/main/res/drawable-v21/launch_background.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/android/app/src/main/res/drawable/launch_background.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/android/app/src/main/res/mipmap-hdpi/ic_launcher.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/android/app/src/main/res/mipmap-mdpi/ic_launcher.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/android/app/src/main/res/values-night/styles.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/android/app/src/main/res/values/styles.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/android/app/src/profile/AndroidManifest.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/android/build.gradle.kts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/android/gradle.properties" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/android/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/android/settings.gradle.kts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Flutter/AppFrameworkInfo.plist" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Flutter/Debug.xcconfig" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Flutter/Release.xcconfig" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Runner.xcodeproj/project.pbxproj" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Runner.xcodeproj/project.xcworkspace/contents.xcworkspacedata" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Runner.xcworkspace/contents.xcworkspacedata" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Runner.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Runner/AppDelegate.swift" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@1x.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@2x.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@3x.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@1x.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@2x.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@3x.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@1x.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@2x.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@3x.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@2x.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@3x.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@1x.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@2x.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-83.5x83.5@2x.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Runner/Assets.xcassets/LaunchImage.imageset/Contents.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@2x.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@3x.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Runner/Base.lproj/LaunchScreen.storyboard" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Runner/Base.lproj/Main.storyboard" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Runner/Info.plist" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Runner/Runner-Bridging-Header.h" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/Runner/SceneDelegate.swift" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/ios/RunnerTests/RunnerTests.swift" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/lib/core/api_client.dart" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/lib/core/app_config.dart" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/lib/core/auth_interceptor.dart" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/lib/core/macos_theme.dart" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/lib/features/auth/auth_controller.dart" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/lib/features/auth/auth_repository.dart" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/lib/features/auth/auth_screen.dart" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/lib/features/auth/token_storage.dart" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/lib/main.dart" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/linux/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/linux/CMakeLists.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/linux/flutter/CMakeLists.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/linux/flutter/generated_plugin_registrant.cc" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/linux/flutter/generated_plugin_registrant.h" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/linux/flutter/generated_plugins.cmake" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/linux/runner/CMakeLists.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/linux/runner/main.cc" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/linux/runner/my_application.cc" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/linux/runner/my_application.h" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/macos/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/macos/Flutter/Flutter-Debug.xcconfig" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/macos/Flutter/Flutter-Release.xcconfig" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/macos/Flutter/GeneratedPluginRegistrant.swift" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/macos/Runner.xcodeproj/project.pbxproj" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/macos/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/macos/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/macos/Runner.xcworkspace/contents.xcworkspacedata" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/macos/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/macos/Runner/AppDelegate.swift" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/macos/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_1024.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_128.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_16.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_256.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_32.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_512.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_64.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/macos/Runner/Base.lproj/MainMenu.xib" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/macos/Runner/Configs/AppInfo.xcconfig" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/macos/Runner/Configs/Debug.xcconfig" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/macos/Runner/Configs/Release.xcconfig" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/macos/Runner/Configs/Warnings.xcconfig" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/macos/Runner/DebugProfile.entitlements" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/macos/Runner/Info.plist" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/macos/Runner/MainFlutterWindow.swift" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/macos/Runner/Release.entitlements" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/macos/RunnerTests/RunnerTests.swift" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/pubspec.lock" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/pubspec.yaml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/web/favicon.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/web/icons/Icon-192.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/web/icons/Icon-512.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/web/icons/Icon-maskable-192.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/web/icons/Icon-maskable-512.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/web/index.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/web/manifest.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/windows/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/windows/CMakeLists.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/windows/flutter/CMakeLists.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/windows/flutter/generated_plugin_registrant.cc" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/windows/flutter/generated_plugin_registrant.h" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/windows/flutter/generated_plugins.cmake" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/windows/runner/CMakeLists.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/windows/runner/Runner.rc" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/windows/runner/flutter_window.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/windows/runner/flutter_window.h" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/windows/runner/main.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/windows/runner/resource.h" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/windows/runner/resources/app_icon.ico" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/windows/runner/runner.exe.manifest" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/windows/runner/utils.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/windows/runner/utils.h" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/windows/runner/win32_window.cpp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/windows/runner/win32_window.h" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/app/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/app/package.json" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -161,61 +25,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.872083480897944" />
-      <entry key="MS500" value="2.5264194819113444" />
-      <entry key="S2" value="4.283369363388717" />
-      <entry key="S5" value="5.18600010161266" />
-      <entry key="S10" value="5.853072685935118" />
-      <entry key="S30" value="9.318558649428759" />
-      <entry key="S60" value="12.376594003866975" />
-      <entry key="M2" value="14.761424464525502" />
-      <entry key="M5" value="16.584640444047828" />
-      <entry key="M10" value="17.36078809632957" />
-      <entry key="M15" value="18.418437379948983" />
-      <entry key="M30" value="31.795580864162222" />
-      <entry key="H1" value="87.42403767613676" />
-      <entry key="H2" value="182.32049164439687" />
-      <entry key="H4" value="274.2396290783198" />
-      <entry key="D1" value="391.49057588379793" />
-      <entry key="W1" value="416.64025478845906" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0015594220446171" />
+      <entry key="S2" value="2.2306841882580186" />
+      <entry key="S5" value="7.265086164535645" />
+      <entry key="S10" value="15.046414103822434" />
+      <entry key="S30" value="32.78572367709802" />
+      <entry key="S60" value="42.29954211289606" />
+      <entry key="M2" value="49.383036648216944" />
+      <entry key="M5" value="58.26310901899566" />
+      <entry key="M10" value="64.32865402896225" />
+      <entry key="M15" value="67.62126565584056" />
+      <entry key="M30" value="81.86619081921904" />
+      <entry key="H1" value="135.4094673675919" />
+      <entry key="H2" value="229.9257647790725" />
+      <entry key="H4" value="323.8888993041838" />
+      <entry key="D1" value="445.9700249586504" />
+      <entry key="W1" value="472.408804328303" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="7.804028125951216E-200" />
-      <entry key="S30" value="4.2733940597091436E-67" />
-      <entry key="S60" value="6.53712021183848E-34" />
-      <entry key="M2" value="2.5568543804767247E-17" />
-      <entry key="M5" value="2.3541781035406988E-7" />
-      <entry key="M10" value="5.876364106706672E-4" />
-      <entry key="M15" value="0.009429588965838571" />
-      <entry key="M30" value="0.18736080932163984" />
-      <entry key="H1" value="0.9306452606467979" />
-      <entry key="H2" value="2.136210884718929" />
-      <entry key="H4" value="3.2603327911282522" />
-      <entry key="D1" value="4.654521277067391" />
-      <entry key="W1" value="4.949078794844695" />
+      <entry key="MS100" value="4.377271517677388E-83" />
+      <entry key="MS500" value="3.3747429383865115E-17" />
+      <entry key="S2" value="7.621846083257954E-5" />
+      <entry key="S5" value="0.022533262173481425" />
+      <entry key="S10" value="0.15011083296511757" />
+      <entry key="S30" value="0.531460116373463" />
+      <entry key="S60" value="0.7290131112493538" />
+      <entry key="M2" value="0.8538226462500002" />
+      <entry key="M5" value="0.9387438474404286" />
+      <entry key="M10" value="0.9692248675911659" />
+      <entry key="M15" value="0.985657960269085" />
+      <entry key="M30" value="1.1451774364511134" />
+      <entry key="H1" value="1.8430079779050759" />
+      <entry key="H2" value="3.036838127473365" />
+      <entry key="H4" value="4.184336243092608" />
+      <entry key="D1" value="5.636360564125329" />
+      <entry key="W1" value="5.946317691992123" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.8141756060332974" />
-      <entry key="MS500" value="2.511332041909864" />
-      <entry key="S2" value="4.277716863550855" />
-      <entry key="S5" value="5.183366915281396" />
-      <entry key="S10" value="5.851163643120618" />
-      <entry key="S30" value="9.316015174598336" />
-      <entry key="S60" value="12.374445227252266" />
-      <entry key="M2" value="14.760007158459162" />
-      <entry key="M5" value="16.58396881194299" />
-      <entry key="M10" value="17.36101024359121" />
-      <entry key="M15" value="18.42757549043678" />
-      <entry key="M30" value="31.982568062420636" />
-      <entry key="H1" value="88.35412853220956" />
-      <entry key="H2" value="184.45614771874463" />
-      <entry key="H4" value="277.499557544342" />
-      <entry key="D1" value="396.1450037156613" />
-      <entry key="W1" value="421.589319449148" />
+      <entry key="MS100" value="0.02664484036774866" />
+      <entry key="MS500" value="0.4858559595282422" />
+      <entry key="S2" value="2.062633245027011" />
+      <entry key="S5" value="7.212246856731242" />
+      <entry key="S10" value="15.15254504855012" />
+      <entry key="S30" value="33.29727901292532" />
+      <entry key="S60" value="43.017233969909185" />
+      <entry key="M2" value="50.23067954963106" />
+      <entry key="M5" value="59.19907559602757" />
+      <entry key="M10" value="65.29636980239421" />
+      <entry key="M15" value="68.60585123915081" />
+      <entry key="M30" value="83.01061981186726" />
+      <entry key="H1" value="137.25175037399868" />
+      <entry key="H2" value="232.9619632442404" />
+      <entry key="H4" value="328.0727854558427" />
+      <entry key="D1" value="451.6062832610657" />
+      <entry key="W1" value="478.3551065828456" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -249,7 +113,8 @@
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "settings.editor.selected.configurable": "dart.settings"
+    "settings.editor.selected.configurable": "dart.settings",
+    "ts.external.directory.path": "/Users/henryburbridge/Desktop/BLE-indoor-navigation/app/node_modules/typescript/lib"
   }
 }]]></component>
   <component name="PyDebuggerOptionsProvider">
