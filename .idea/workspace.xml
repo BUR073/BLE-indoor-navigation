@@ -4,21 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="83944536-b6ce-448e-91b4-afb31f2533e0" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/package-lock.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/app/package.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/Enums/authModeEnum.ts" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/enums/authModeEnum.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/Interfaces/ApiClientConfig.ts" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/interfaces/ApiClientConfig.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/Interfaces/TokenPairResponse.ts" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/interfaces/TokenPairResponse.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/Interfaces/UserProfile.ts" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/interfaces/UserProfile.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/app/auth.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/app/auth.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/providers/authContext.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/providers/authContext.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/services/ApiClient.ts" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/services/ApiClient.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/src/services/auth/authRepository.ts" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/services/auth/authRepository.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" />
-    </list>
+    <list default="true" id="83944536-b6ce-448e-91b4-afb31f2533e0" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -36,61 +22,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="1.561464669257303E-210" />
-      <entry key="S2" value="3.5349480888380237E-53" />
-      <entry key="S5" value="1.0455703172341717E-21" />
-      <entry key="S10" value="3.235093324558572E-11" />
-      <entry key="S30" value="3.960290590436013E-4" />
-      <entry key="S60" value="0.04137011149609695" />
-      <entry key="M2" value="0.5657153822232182" />
-      <entry key="M5" value="3.8178460456416854" />
-      <entry key="M10" value="13.598505720883582" />
-      <entry key="M15" value="27.17890509446255" />
-      <entry key="M30" value="69.52697252381864" />
-      <entry key="H1" value="143.7528149905526" />
-      <entry key="H2" value="259.5300742618552" />
-      <entry key="H4" value="384.82370650724675" />
-      <entry key="D1" value="565.1747416666221" />
-      <entry key="W1" value="606.7029180183371" />
-    </decayedCancelled>
-    <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="2.394005742129246E-154" />
-      <entry key="S5" value="3.5616404506450962E-62" />
-      <entry key="S10" value="1.8872308948947118E-31" />
-      <entry key="S30" value="5.7360095226806875E-11" />
-      <entry key="S60" value="7.5978411085395566E-6" />
-      <entry key="M2" value="0.003043952799175274" />
-      <entry key="M5" value="0.20599479716134494" />
-      <entry key="M10" value="1.3067188748958172" />
-      <entry key="M15" value="2.6643621876815824" />
-      <entry key="M30" value="5.859008651487742" />
-      <entry key="H1" value="9.288618482855622" />
-      <entry key="H2" value="12.48735169804817" />
-      <entry key="H4" value="15.069690694761627" />
-      <entry key="D1" value="18.21268107593747" />
-      <entry key="W1" value="18.88360161632211" />
-    </decayedSelected>
-    <decayedShown>
       <entry key="MS100" value="1.0" />
       <entry key="MS500" value="1.0" />
       <entry key="S2" value="1.0" />
       <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0000000000323364" />
-      <entry key="S30" value="1.0003943148027357" />
-      <entry key="S60" value="1.0411622358783466" />
-      <entry key="M2" value="1.5669727837168113" />
-      <entry key="M5" value="5.017926661111143" />
-      <entry key="M10" value="15.89383842033597" />
-      <entry key="M15" value="30.82928366628546" />
-      <entry key="M30" value="76.37193461534835" />
-      <entry key="H1" value="154.03101787710665" />
-      <entry key="H2" value="273.0108770545447" />
-      <entry key="H4" value="400.8896524036978" />
-      <entry key="D1" value="584.3867124309267" />
-      <entry key="W1" value="626.5864156664061" />
+      <entry key="S10" value="1.0000000000304408" />
+      <entry key="S30" value="1.0003880761109005" />
+      <entry key="S60" value="1.0409526131652747" />
+      <entry key="M2" value="1.5628536043863126" />
+      <entry key="M5" value="4.810108972525795" />
+      <entry key="M10" value="14.584719676261052" />
+      <entry key="M15" value="28.16053283385503" />
+      <entry key="M30" value="70.50346930332164" />
+      <entry key="H1" value="144.72851550240156" />
+      <entry key="H2" value="260.50813829318406" />
+      <entry key="H4" value="385.8074431528478" />
+      <entry key="D1" value="566.1707607099631" />
+      <entry key="W1" value="607.7023075205983" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="1.7659281097852697E-154" />
+      <entry key="S5" value="3.1534736603214705E-62" />
+      <entry key="S10" value="1.7758022582262557E-31" />
+      <entry key="S30" value="5.620820535307893E-11" />
+      <entry key="S60" value="7.521165318556068E-6" />
+      <entry key="M2" value="0.003028554390486028" />
+      <entry key="M5" value="0.20557733747646584" />
+      <entry key="M10" value="1.3053941348774525" />
+      <entry key="M15" value="2.6625611454286005" />
+      <entry key="M30" value="5.857028045008975" />
+      <entry key="H1" value="9.287048366299793" />
+      <entry key="H2" value="12.486296243660417" />
+      <entry key="H4" value="15.06905382204223" />
+      <entry key="D1" value="18.212552790137238" />
+      <entry key="W1" value="18.883582614606865" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.0022748702860712023" />
+      <entry key="MS500" value="0.2960679029634081" />
+      <entry key="S2" value="0.7376457285414197" />
+      <entry key="S5" value="0.8853992153391853" />
+      <entry key="S10" value="0.9409565427778513" />
+      <entry key="S30" value="0.9803046675244352" />
+      <entry key="S60" value="1.0306550489292512" />
+      <entry key="M2" value="1.5590459566861377" />
+      <entry key="M5" value="5.007757559213617" />
+      <entry key="M10" value="15.877725387758462" />
+      <entry key="M15" value="30.808443840991114" />
+      <entry key="M30" value="76.34611749209547" />
+      <entry key="H1" value="154.00498099640944" />
+      <entry key="H2" value="272.98780166313594" />
+      <entry key="H4" value="400.87271007301064" />
+      <entry key="D1" value="584.3825961497082" />
+      <entry key="W1" value="626.5857851608018" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -108,30 +94,30 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "dart.analysis.tool.window.visible": "false",
-    "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/Users/henryburbridge/Desktop/BLE-indoor-navigation",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "run.code.analysis.last.selected.profile": "pProject Default",
-    "settings.editor.selected.configurable": "terminal",
-    "ts.external.directory.path": "/Users/henryburbridge/Desktop/BLE-indoor-navigation/node_modules/typescript/lib"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;dart.analysis.tool.window.visible&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/henryburbridge/Desktop/BLE-indoor-navigation&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;terminal&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;/Users/henryburbridge/Desktop/BLE-indoor-navigation/node_modules/typescript/lib&quot;
   }
-}]]></component>
+}</component>
   <component name="PyDebuggerOptionsProvider">
     <option name="myDebuggerBackend" value="DEBUGPY" />
   </component>

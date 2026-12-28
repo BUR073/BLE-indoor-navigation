@@ -9,3 +9,6 @@ app/.flutter-plugins*
 
 Firmware/build*/
 Firmware/sdkconfig
+
+node_modules/
+**/node_modules/
