@@ -1,4 +1,4 @@
-import {ApiClientConfig} from "@/Interfaces/ApiClientConfig";
+import {ApiClientConfig} from "@/interfaces/ApiClientConfig";
 import {tokenStorage} from "@/services/auth/tokenStorage";
 
 export class ApiClient {

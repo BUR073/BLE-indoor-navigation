@@ -1,0 +1,14 @@
+{
+  "name": "BLE-indoor-navigation",
+  "lockfileVersion": 3,
+  "requires": true,
+  "private": true,
+  "workspaces": [
+    "app"
+  ],
+  "packages": {},
+  "scripts": {
+    "start": "npm --workspace=app run start",
+    "typecheck": "npm --workspace=app run typecheck"
+  }
+}

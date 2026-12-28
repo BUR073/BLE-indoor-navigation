@@ -3,7 +3,7 @@ import { Platform } from 'react-native';
 import { ApiClient } from '@/services/ApiClient';
 import { AuthRepository } from '@/services/auth/authRepository';
 import { tokenStorage} from "@/services/auth/tokenStorage";
-import { UserProfile } from '@/Interfaces/UserProfile';
+import { UserProfile } from '@/interfaces/UserProfile';
 
 function getApiBaseUrl(): string {
     if (process.env.EXPO_PUBLIC_API_URL) {

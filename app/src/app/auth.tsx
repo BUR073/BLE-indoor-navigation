@@ -9,7 +9,7 @@ import {
     TextInput,
     View,
 } from 'react-native';
-import { AuthModeEnum } from '@/Enums/authModeEnum';
+import { AuthModeEnum } from '@/enums/authModeEnum';
 import { useAuth } from '@/providers/authContext';
 
 export default function AuthScreen() {
