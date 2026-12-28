@@ -1,7 +1,9 @@
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react';
 import { Platform } from 'react-native';
-import { ApiClient, tokenStorage } from './ApiClient';
-import { AuthRepository, UserProfile } from './auth/authRepository';
+import { ApiClient } from '@/services/ApiClient';
+import { AuthRepository } from '@/services/auth/authRepository';
+import { tokenStorage} from "@/services/auth/tokenStorage";
+import { UserProfile } from '@/Interfaces/UserProfile';
 
 function getApiBaseUrl(): string {
     if (process.env.EXPO_PUBLIC_API_URL) {

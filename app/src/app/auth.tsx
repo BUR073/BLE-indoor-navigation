@@ -10,7 +10,7 @@ import {
     View,
 } from 'react-native';
 import { AuthModeEnum } from '@/Enums/authModeEnum';
-import { useAuth } from '@/services/authContext';
+import { useAuth } from '@/providers/authContext';
 
 export default function AuthScreen() {
     const { login, register } = useAuth();

@@ -1,7 +1,7 @@
 import { ApiClient } from '../ApiClient';
 import { tokenStorage } from './tokenStorage';
-import { UserProfile } from "@/interfaces/UserProfile";
-import { TokenPairResponse } from "@/interfaces/TokenPairResponse";
+import { UserProfile } from "@/Interfaces/UserProfile";
+import { TokenPairResponse } from "@/Interfaces/TokenPairResponse";
 
 export class AuthRepository {
     constructor(private readonly api: ApiClient) {}

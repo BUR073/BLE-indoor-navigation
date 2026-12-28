@@ -1,5 +1,5 @@
 import { Pressable, StyleSheet, Text, View } from 'react-native';
-import { useAuth } from '@/services/authContext';
+import { useAuth } from '@/providers/authContext';
 
 export default function HomeScreen() {
   const { user, logout } = useAuth();

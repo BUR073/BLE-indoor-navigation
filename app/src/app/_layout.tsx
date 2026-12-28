@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { ActivityIndicator, View } from 'react-native';
 import { Stack, useRouter, useSegments } from 'expo-router';
-import { AuthProvider, useAuth } from '@/services/authContext';
+import { AuthProvider, useAuth } from '@/providers/authContext';
 
 function RootNavigator() {
     const { isAuthenticated, isLoading } = useAuth();
