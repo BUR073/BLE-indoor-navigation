@@ -5,8 +5,13 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="83944536-b6ce-448e-91b4-afb31f2533e0" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/app/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/app.json" beforeDir="false" afterPath="$PROJECT_DIR$/app/app.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/app/package-lock.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/app/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/app/_layout.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/app/_layout.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/src/app/index.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/src/app/index.tsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -26,60 +31,60 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0015594220446171" />
-      <entry key="S2" value="2.2306841882580186" />
-      <entry key="S5" value="7.265086164535645" />
-      <entry key="S10" value="15.046414103822434" />
-      <entry key="S30" value="32.78572367709802" />
-      <entry key="S60" value="42.29954211289606" />
-      <entry key="M2" value="49.383036648216944" />
-      <entry key="M5" value="58.26310901899566" />
-      <entry key="M10" value="64.32865402896225" />
-      <entry key="M15" value="67.62126565584056" />
-      <entry key="M30" value="81.86619081921904" />
-      <entry key="H1" value="135.4094673675919" />
-      <entry key="H2" value="229.9257647790725" />
-      <entry key="H4" value="323.8888993041838" />
-      <entry key="D1" value="445.9700249586504" />
-      <entry key="W1" value="472.408804328303" />
+      <entry key="MS500" value="1.000000017967937" />
+      <entry key="S2" value="1.0116819615430799" />
+      <entry key="S5" value="1.2089337561426152" />
+      <entry key="S10" value="1.8179220139642358" />
+      <entry key="S30" value="5.01286813876614" />
+      <entry key="S60" value="8.921139432453764" />
+      <entry key="M2" value="15.043654091202027" />
+      <entry key="M5" value="27.799444857204076" />
+      <entry key="M10" value="47.1204917397923" />
+      <entry key="M15" value="65.21759650689341" />
+      <entry key="M30" value="106.5771141750188" />
+      <entry key="H1" value="174.43804496852223" />
+      <entry key="H2" value="281.06126775373247" />
+      <entry key="H4" value="392.2875888326569" />
+      <entry key="D1" value="545.5959696998932" />
+      <entry key="W1" value="579.9874721710624" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="4.377271517677388E-83" />
-      <entry key="MS500" value="3.3747429383865115E-17" />
-      <entry key="S2" value="7.621846083257954E-5" />
-      <entry key="S5" value="0.022533262173481425" />
-      <entry key="S10" value="0.15011083296511757" />
-      <entry key="S30" value="0.531460116373463" />
-      <entry key="S60" value="0.7290131112493538" />
-      <entry key="M2" value="0.8538226462500002" />
-      <entry key="M5" value="0.9387438474404286" />
-      <entry key="M10" value="0.9692248675911659" />
-      <entry key="M15" value="0.985657960269085" />
-      <entry key="M30" value="1.1451774364511134" />
-      <entry key="H1" value="1.8430079779050759" />
-      <entry key="H2" value="3.036838127473365" />
-      <entry key="H4" value="4.184336243092608" />
-      <entry key="D1" value="5.636360564125329" />
-      <entry key="W1" value="5.946317691992123" />
+      <entry key="MS100" value="4.4691393690380205E-306" />
+      <entry key="MS500" value="8.512258026765988E-62" />
+      <entry key="S2" value="5.401460380579255E-16" />
+      <entry key="S5" value="7.816358641299993E-7" />
+      <entry key="S10" value="8.841221765741314E-4" />
+      <entry key="S30" value="0.1008691902695152" />
+      <entry key="S60" value="0.4365041393080494" />
+      <entry key="M2" value="1.2545573781993917" />
+      <entry key="M5" value="3.0090230056150795" />
+      <entry key="M10" value="4.6657332115202" />
+      <entry key="M15" value="5.694914889158483" />
+      <entry key="M30" value="7.355521768733954" />
+      <entry key="H1" value="8.994039013122714" />
+      <entry key="H2" value="10.795663860891297" />
+      <entry key="H4" value="12.413139575333155" />
+      <entry key="D1" value="14.475538803286852" />
+      <entry key="W1" value="14.922345723670297" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.02664484036774866" />
-      <entry key="MS500" value="0.4858559595282422" />
-      <entry key="S2" value="2.062633245027011" />
-      <entry key="S5" value="7.212246856731242" />
-      <entry key="S10" value="15.15254504855012" />
-      <entry key="S30" value="33.29727901292532" />
-      <entry key="S60" value="43.017233969909185" />
-      <entry key="M2" value="50.23067954963106" />
-      <entry key="M5" value="59.19907559602757" />
-      <entry key="M10" value="65.29636980239421" />
-      <entry key="M15" value="68.60585123915081" />
-      <entry key="M30" value="83.01061981186726" />
-      <entry key="H1" value="137.25175037399868" />
-      <entry key="H2" value="232.9619632442404" />
-      <entry key="H4" value="328.0727854558427" />
-      <entry key="D1" value="451.6062832610657" />
-      <entry key="W1" value="478.3551065828456" />
+      <entry key="MS100" value="0.034434534871144076" />
+      <entry key="MS500" value="0.509798850445778" />
+      <entry key="S2" value="0.8548140937731216" />
+      <entry key="S5" value="1.1317811522008752" />
+      <entry key="S10" value="1.7612070348891413" />
+      <entry key="S30" value="5.040465822458624" />
+      <entry key="S60" value="9.282012869004845" />
+      <entry key="M2" value="16.228273785336555" />
+      <entry key="M5" value="30.755359957460836" />
+      <entry key="M10" value="51.74832799360143" />
+      <entry key="M15" value="70.88311031360607" />
+      <entry key="M30" value="113.91504788405933" />
+      <entry key="H1" value="183.42214498346917" />
+      <entry key="H2" value="291.85144761579784" />
+      <entry key="H4" value="404.6977770532154" />
+      <entry key="D1" value="560.0709742163776" />
+      <entry key="W1" value="594.9097402817883" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -94,34 +99,36 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "dart.analysis.tool.window.visible": "false",
-    "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/Users/henryburbridge/Desktop/BLE-indoor-navigation",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "settings.editor.selected.configurable": "dart.settings",
-    "ts.external.directory.path": "/Users/henryburbridge/Desktop/BLE-indoor-navigation/app/node_modules/typescript/lib"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;dart.analysis.tool.window.visible&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;auth&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/henryburbridge/Desktop/BLE-indoor-navigation&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;terminal&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;/Users/henryburbridge/Desktop/BLE-indoor-navigation/app/node_modules/typescript/lib&quot;
   }
-}]]></component>
+}</component>
   <component name="PyDebuggerOptionsProvider">
     <option name="myDebuggerBackend" value="DEBUGPY" />
   </component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/app/src/interfaces" />
+      <recent name="$PROJECT_DIR$/app/src/services/auth" />
       <recent name="$PROJECT_DIR$/backend/app" />
     </key>
   </component>
